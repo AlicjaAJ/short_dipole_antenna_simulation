@@ -1,0 +1,9 @@
+Sources used to develope this simulation:
+1. Basic information about dipole antennas - https://www.elprocus.com/short-dipole-antenna/
+2. A bit more complex (still basic though) information about antennas - https://www.acmaustin.com/lecture_notes/antennas.pdf
+3. Poynter vector - https://en.wikipedia.org/wiki/Poynting_vector#
+
+
+MOST IMPORTANT SOURCES:
+1. https://ocw.mit.edu/courses/res-6-002-electromagnetic-field-theory-a-problem-solving-approach-spring-2008/resources/mitres_6_002s08_chp09_text/
+2. https://www.acmaustin.com/lecture_notes/antennas.pdf
