@@ -18,4 +18,5 @@ ef = 0.9 # theoretical efficiency of the antenna
 Simulation parameters
 """
 FREQUENCY = 400e6          # 400 MHz
-
+LENGTH = 1                 # 1 m
+CURRENT = 1                # 1 A
