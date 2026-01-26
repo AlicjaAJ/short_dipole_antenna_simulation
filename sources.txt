@@ -2,6 +2,8 @@ Sources used to develope this simulation:
 1. Basic information about dipole antennas - https://www.elprocus.com/short-dipole-antenna/
 2. A bit more complex (still basic though) information about antennas - https://www.acmaustin.com/lecture_notes/antennas.pdf
 3. Poynter vector - https://en.wikipedia.org/wiki/Poynting_vector#
+4. Understanding planes and antennas - https://ia800501.us.archive.org/30/items/AntennaTheoryAnalysisAndDesign3rdEd/Antenna%20Theory%20Analysis%20and%20Design%203rd%20ed.pdf
+5. Elevation and Azimuth plane - https://www.avw.co.nz/wp-content/uploads/2020/08/Antenna-Patterns-and-Their-Meaning.pdf
 
 
 MOST IMPORTANT SOURCES:
