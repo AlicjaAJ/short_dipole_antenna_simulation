@@ -22,6 +22,17 @@ As mentioned obove, this project is **strictly theoretical simulation** of a Sho
 - Foundation for more complex antenna simulations
 
 ## Theoretical Background
+### Antenna Model
+
+### Field Regions around an Antenna
+
+### Elevation and Azimuth Plane Pattern
+#### Elevation Plane
+The Elevation Plane (E-Plane) visualizes the antenna radiation pattern in X-Z plane (when ϕ=0°) as a function of elevation angle θ=[0°, 360°]. The analysis of antenna energy pattern is crucial for coverage analysis: determining, if antenna covers high-elevation angless, determining nulls and optimizing positoning.
+#####
+The code normalizes the radiation pattern to 0 dB at the maximum radiation point, so that IEEE standards are met. It also simplifies identifying the relative strength of radiation in different directions.
+
+
 
 ## Completion Status
 ```
@@ -51,5 +62,6 @@ short_dipole_antenna/
 ## Limitations
 
 ## References
+
 
 
